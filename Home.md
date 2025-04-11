@@ -1,2 +1,1 @@
-# Apama vscode extention
-
+# Apama Extension for Visual Studio Code
